@@ -15,7 +15,7 @@
     "run_flutter_example.sh"
   ],
   "rules": [
-    "Install `wukong_easy_sdk: 1.2.1` (`package:wukong_easy_sdk/wukong_easy_sdk.dart`) for lightweight Flutter real-time messaging and durable AI streaming. For full local SQLite conversations and offline sync, use `wukongimfluttersdk` (`/wukongim/wukongimfluttersdk`).",
+    "Install `wukong_easy_sdk: 1.2.1` for lightweight Flutter real-time messaging and AI streaming. For full local SQLite conversations and offline sync, use `wukongimfluttersdk` (`/wukongim/wukongimfluttersdk`).",
     "The default device category is APP (`0`) (APP=0, WEB=1, PC=2); register the user token with the exact matching `device_flag` on your trusted backend.",
     "Prefer `WuKongEasySDK.createInstance()` for screen/session-owned connections or account switching, and store listener function references so you can remove them in `dispose()`.",
     "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/event`) strictly inside a trusted backend (BFF); Flutter clients connect only to Gateway WebSocket (`ws://` local / `wss://` production on `:5200`).",
