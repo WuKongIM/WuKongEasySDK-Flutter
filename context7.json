@@ -1,0 +1,24 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/wukongim/wukongeasysdk-flutter",
+  "public_key": "pk_L60ILCRx8vAUTqc0JZ1aw",
+  "projectTitle": "WuKongEasySDK Flutter (wukong_easy_sdk)",
+  "description": "Official lightweight WuKongIM v3 Flutter SDK (`wukong_easy_sdk`) for WebSocket JSON-RPC real-time messaging, live rooms, notifications, and durable AI streaming.",
+  "excludeFolders": [
+    ".github",
+    "test"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "pubspec.lock",
+    "quick_run.sh",
+    "run_flutter_example.sh"
+  ],
+  "rules": [
+    "Install `wukong_easy_sdk: 1.2.1` (`package:wukong_easy_sdk/wukong_easy_sdk.dart`) for lightweight Flutter real-time messaging and durable AI streaming. For full local SQLite conversations and offline sync, use `wukongimfluttersdk` (`/wukongim/wukongimfluttersdk`).",
+    "The default device category is APP (`0`) (APP=0, WEB=1, PC=2); register the user token with the exact matching `device_flag` on your trusted backend.",
+    "Prefer `WuKongEasySDK.createInstance()` for screen/session-owned connections or account switching, and store listener function references so you can remove them in `dispose()`.",
+    "Keep all WuKongIM HTTP API (`:5001`) calls (`/user/token`, `/route`, `/channel*`, `/message/event`) strictly inside a trusted backend (BFF); Flutter clients connect only to Gateway WebSocket (`ws://` local / `wss://` production on `:5200`).",
+    "Refer to `/wukongim/wukongim` (`https://docs.githubim.com/llms.txt`) for WuKongIM v3 server setup (`wukongim dev`, 256-slot single-node cluster) and official Flutter EasySDK guides (`https://docs.githubim.com/en/sdk/easy/flutter/getting-started`)."
+  ]
+}
